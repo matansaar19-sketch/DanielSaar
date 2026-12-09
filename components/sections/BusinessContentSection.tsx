@@ -34,7 +34,7 @@ export function BusinessContentSection() {
 
     <MotionFade>
 
-      <section id="business-content" aria-labelledby="business-heading" className="border-b border-[#f6d199] bg-white px-4 pb-24 pt-16 sm:px-8 content:px-0 content:pb-[310px] content:pt-[100px]">
+      <section id="business-content" aria-labelledby="business-heading" className="bg-white px-4 pb-24 pt-16 sm:px-8 content:px-0 content:pb-[310px] content:pt-[100px]">
 
         <div className="mx-auto flex max-w-[1450px] flex-col items-center gap-20 content:gap-40">
 
