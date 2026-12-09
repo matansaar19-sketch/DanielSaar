@@ -19,8 +19,8 @@ export default function HomePage() {
       <main id="main-content">
         <HeroSection />
         <StoryChoiceSection />
-        <BusinessContentSection />
         <PersonalStorySection />
+        <BusinessContentSection />
         <AboutSection />
         <TestimonialsSection items={items} />
         <FaqSection />
