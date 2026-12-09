@@ -13,7 +13,7 @@ export function HeroSection() {
     <MotionFade eager>
       <section aria-labelledby="hero-heading" className="flex justify-center px-4 pb-12 pt-4 sm:px-6 lg:px-10 lg:pb-24">
         <div
-          className="w-full max-w-[1820px] rounded-[30px] bg-paper bg-[length:190px_auto] bg-left-top bg-no-repeat px-[8px] py-[90px] lg:bg-[length:420px_auto] lg:p-0"
+          className="w-full max-w-[1820px] rounded-[30px] bg-paper bg-[length:190px_auto] bg-left-top bg-no-repeat px-[8px] py-10 lg:bg-[length:420px_auto] lg:p-0"
           style={{ backgroundImage: `url(${withBasePath("/figma/hero-paper-tear.webp")})` }}
         >
           {/* Paper-tone card with a torn-paper accent in the top-left corner.
@@ -22,9 +22,9 @@ export function HeroSection() {
           {/* Desktop vertical padding scales with screen size so the card stays a wide rectangle
               on every desktop screen (it was a fixed 200px top/bottom, ~830px tall, which looked boxy). */}
           <div className="rounded-[30px] lg:py-16 xl:py-20">
-            <div className="mx-auto flex max-w-[838px] flex-col items-center gap-20 lg:flex-row lg:items-center lg:justify-center lg:gap-20">
+            <div className="mx-auto flex max-w-[838px] flex-col items-center gap-8 lg:flex-row lg:items-center lg:justify-center lg:gap-20">
               {/* Portrait — top on mobile, right on desktop RTL */}
-              <div className="relative h-[287px] w-[192px] shrink-0 overflow-hidden rounded-[20px] shadow-[0px_4px_4px_rgba(0,0,0,0.25)] lg:h-[430px] lg:w-[287px]">
+              <div className="relative h-[220px] w-[148px] shrink-0 overflow-hidden rounded-[20px] shadow-[0px_4px_4px_rgba(0,0,0,0.25)] lg:h-[430px] lg:w-[287px]">
                 <ResponsiveFigmaPicture
                   asset={figma.heroPortrait}
                   alt="דניאל סער, כותבת ועורכת תוכן"
@@ -36,7 +36,7 @@ export function HeroSection() {
               </div>
 
               {/* Text + CTA — mobile/desktop unchanged; tablet (md–lg) centers the block, text stays right-aligned */}
-              <div className="flex w-full flex-col items-start gap-[60px] px-2 md:mx-auto md:max-w-[369px] lg:mx-0 lg:max-w-[471px] lg:gap-10 lg:px-0">
+              <div className="flex w-full flex-col items-start gap-7 px-2 md:mx-auto md:max-w-[369px] lg:mx-0 lg:max-w-[471px] lg:gap-10 lg:px-0">
                 <div className="flex w-full flex-col items-start gap-5">
                   <div className="relative h-[64px] w-[234px] shrink-0">
                     <ResponsiveFigmaPicture
@@ -48,7 +48,7 @@ export function HeroSection() {
                     />
                   </div>
                   <div className="flex w-full flex-col items-start gap-2.5 text-right">
-                    <h1 id="hero-heading" className="w-full text-[34px] font-semibold text-ink">
+                    <h1 id="hero-heading" className="w-full text-[34px] font-bold text-ink lg:text-[42px]">
                       סטוריטלינג עסקי ואישי
                     </h1>
                     <p className="w-full text-2xl text-ink-soft">

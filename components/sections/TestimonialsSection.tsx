@@ -4,6 +4,8 @@ import useEmblaCarousel from "embla-carousel-react";
 import { useCallback, useEffect, useState } from "react";
 import { figma } from "@/lib/figma-assets";
 import { siteOperator } from "@/lib/legal/site-operator";
+import { AnimatedButton } from "@/components/AnimatedButton";
+import { WHATSAPP_MESSAGES, whatsappUrl } from "@/lib/whatsapp";
 import { useEmblaAutoplayPlugin, useEmblaAutoplaySync } from "@/lib/use-embla-autoplay";
 import { useEmblaKeyboard } from "@/lib/use-embla-keyboard";
 
@@ -17,7 +19,7 @@ export type Testimonial = {
 
 function QuoteCard({ t }: { t: Testimonial }) {
   return (
-    <article className="flex h-full min-h-[220px] w-full max-w-[310px] flex-col items-end gap-4 rounded-lg border border-[#e98c00] bg-white p-4 shadow-[0px_4px_2px_rgba(0,0,0,0.25)] transition-shadow duration-300 hover:shadow-[0px_12px_28px_rgba(233,140,0,0.2)]">
+    <article className="flex h-full min-h-[220px] w-full max-w-[310px] flex-col items-end gap-4 rounded-lg border border-ink/20 bg-white p-4 shadow-[0px_4px_2px_rgba(0,0,0,0.25)] transition-shadow duration-300 hover:shadow-[0px_12px_28px_rgba(233,140,0,0.2)]">
       <div className="size-[45px] shrink-0">
         <picture>
           <source media="(min-width: 1024px)" srcSet={figma.quote.desktop} />
@@ -32,7 +34,7 @@ function QuoteCard({ t }: { t: Testimonial }) {
           <p className="font-semibold text-ink">{t.name}</p>
           <p className="text-xs text-ink">{t.role}</p>
         </div>
-        <div className="flex size-12 shrink-0 items-center justify-center rounded-full border border-[#e98c00] text-xl font-bold text-[#e98c00]" aria-hidden>
+        <div className="flex size-12 shrink-0 items-center justify-center rounded-full border border-ink/30 text-xl font-bold text-ink-soft" aria-hidden>
           {t.initial}
         </div>
       </footer>
@@ -116,7 +118,7 @@ export function TestimonialsSection({ items }: { items: Testimonial[] }) {
         &rdquo;
       </span>
       <div className="relative mx-auto flex max-w-[1920px] flex-col gap-10 lg:gap-16">
-        <h2 id="testimonials-heading" className="text-center text-3xl font-semibold text-ink lg:text-[40px]">
+        <h2 id="testimonials-heading" className="text-center text-3xl font-bold text-ink lg:text-[42px]">
           חוות דעת
         </h2>
         <MobileTestimonialsCarousel items={items} />
@@ -129,7 +131,7 @@ export function TestimonialsSection({ items }: { items: Testimonial[] }) {
         </div>
         <a
           href={siteOperator.googleReviewsUrl}
-          className="inline-flex items-center justify-center gap-2 text-xl font-semibold text-[#e98c00] transition-opacity hover:opacity-80"
+          className="inline-flex items-center justify-center gap-2 text-xl font-semibold text-ink transition-opacity hover:opacity-80"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -139,6 +141,17 @@ export function TestimonialsSection({ items }: { items: Testimonial[] }) {
           </picture>
           צפו בכל הביקורות בגוגל
         </a>
+        {/* Second WhatsApp entry point: the lower half of the page had none */}
+        <AnimatedButton
+          href={whatsappUrl(WHATSAPP_MESSAGES.hero)}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="ליצירת קשר בוואטסאפ"
+          className="mx-auto inline-flex h-12 w-full max-w-[340px] items-center justify-center gap-1 rounded-lg px-5 py-3 text-lg font-semibold"
+        >
+          <span>ליצירת קשר בוואטסאפ</span>
+          <img src={figma.waHeroButton} alt="" width={24} height={24} className="size-6 shrink-0" aria-hidden />
+        </AnimatedButton>
       </div>
     </section>
   );
