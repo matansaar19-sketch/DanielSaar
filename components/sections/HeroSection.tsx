@@ -11,9 +11,9 @@ const waHero = whatsappUrl(WHATSAPP_MESSAGES.hero);
 export function HeroSection() {
   return (
     <MotionFade eager>
-      <section aria-labelledby="hero-heading" className="flex justify-center px-4 pb-12 pt-4 sm:px-6 lg:px-10 lg:pb-24">
+      <section aria-labelledby="hero-heading" className="flex justify-center pb-12 lg:pb-24">
         <div
-          className="w-full max-w-[1820px] rounded-[30px] bg-paper bg-[length:190px_auto] bg-left-top bg-no-repeat px-[8px] py-10 lg:bg-[length:420px_auto] lg:p-0"
+          className="w-full bg-paper bg-[length:190px_auto] bg-left-top bg-no-repeat px-6 py-10 lg:bg-[length:420px_auto] lg:p-0"
           style={{ backgroundImage: `url(${withBasePath("/figma/hero-paper-tear.webp")})` }}
         >
           {/* Paper-tone card with a torn-paper accent in the top-left corner.
@@ -21,7 +21,7 @@ export function HeroSection() {
               and is kept small enough to stay clear of the title and portrait. */}
           {/* Desktop vertical padding scales with screen size so the card stays a wide rectangle
               on every desktop screen (it was a fixed 200px top/bottom, ~830px tall, which looked boxy). */}
-          <div className="rounded-[30px] lg:py-16 xl:py-20">
+          <div className="lg:py-16 xl:py-20">
             <div className="mx-auto flex max-w-[838px] flex-col items-center gap-8 lg:flex-row lg:items-center lg:justify-center lg:gap-20">
               {/* Portrait — top on mobile, right on desktop RTL */}
               <div className="relative h-[220px] w-[148px] shrink-0 overflow-hidden rounded-[20px] shadow-[0px_4px_4px_rgba(0,0,0,0.25)] lg:h-[430px] lg:w-[287px]">
