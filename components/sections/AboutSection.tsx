@@ -17,7 +17,7 @@ export function AboutSection() {
               <div className="flex w-full max-w-2xl min-w-0 flex-col items-end gap-10 text-right sm:mx-auto about:order-2 about:mx-0 about:max-w-none about:flex-1 about:gap-[60px]">
                 <div className="flex w-full flex-col items-stretch gap-4 text-right">
                   <p className="text-xl font-semibold tracking-wide text-ink-soft">הסיפור שלי</p>
-                  <h2 id="about-heading" className="w-full text-3xl font-semibold text-ink about:text-[42px]">
+                  <h2 id="about-heading" className="w-full text-3xl font-bold text-ink about:text-[42px]">
                     דניאל סער
                   </h2>
                   <p className="w-full text-lg leading-10 text-ink-soft about:text-[22px]">
