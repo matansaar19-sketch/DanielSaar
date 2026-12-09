@@ -6,7 +6,7 @@ import { withBasePath } from "@/lib/base-path";
 export function AboutSection() {
   return (
     <MotionFade>
-      <section aria-labelledby="about-heading" className="flex justify-center py-16 about:py-24">
+      <section aria-labelledby="about-heading" className="flex justify-center pb-16 about:pb-24">
         {/* Same full-width cream band + torn-paper corner as the hero */}
         <div
           className="w-full bg-paper bg-[length:190px_auto] bg-left-top bg-no-repeat px-6 py-16 sm:px-10 lg:bg-[length:420px_auto] about:p-0"
