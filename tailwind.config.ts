@@ -17,6 +17,7 @@ export default {
         "ink-soft": "var(--ink-soft)",
         surface: "var(--surface)",
         paper: "var(--paper)",
+        "paper-light": "var(--paper-light)",
       },
       fontFamily: {
         sans: ["var(--font-assistant)", "Assistant", "system-ui", "sans-serif"],
