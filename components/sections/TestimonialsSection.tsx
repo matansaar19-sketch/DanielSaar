@@ -17,7 +17,7 @@ export type Testimonial = {
 
 function QuoteCard({ t }: { t: Testimonial }) {
   return (
-    <article className="flex h-full min-h-[220px] w-full max-w-[310px] flex-col items-end gap-4 rounded-lg border border-[#e98c00] bg-paper-light p-4 shadow-[0px_4px_2px_rgba(0,0,0,0.25)] transition-shadow duration-300 hover:shadow-[0px_12px_28px_rgba(233,140,0,0.2)]">
+    <article className="flex h-full min-h-[220px] w-full max-w-[310px] flex-col items-end gap-4 rounded-lg border border-[#e98c00] bg-white p-4 shadow-[0px_4px_2px_rgba(0,0,0,0.25)] transition-shadow duration-300 hover:shadow-[0px_12px_28px_rgba(233,140,0,0.2)]">
       <div className="size-[45px] shrink-0">
         <picture>
           <source media="(min-width: 1024px)" srcSet={figma.quote.desktop} />
