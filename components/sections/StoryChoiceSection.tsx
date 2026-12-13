@@ -5,7 +5,7 @@ import { BusinessStoryCard, PersonalStoryCard } from "@/components/sections/Stor
 export function StoryChoiceSection() {
   return (
     <MotionFade>
-      <section aria-labelledby="story-choice-title" className="bg-white px-4 pb-24 pt-12 sm:px-8 lg:px-[100px] lg:pb-[200px] lg:pt-[50px]">
+      <section aria-labelledby="story-choice-title" className="bg-white px-4 pb-24 pt-12 sm:px-8 lg:px-[100px] lg:pb-[120px] lg:pt-[50px]">
         <div className="mx-auto flex max-w-[1920px] flex-col items-center gap-10 lg:gap-20">
           <div className="flex flex-col items-center gap-3 text-center lg:gap-3">
             <h2 id="story-choice-title" className="text-[30px] font-bold tracking-tight text-ink sm:text-[40px] lg:text-[42px]">
