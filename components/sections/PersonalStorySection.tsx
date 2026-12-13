@@ -40,12 +40,12 @@ export function PersonalStorySection() {
                 <span className="rounded-full border border-ink px-4 py-1.5 text-[15px] font-semibold text-ink">
                   אישי
                 </span>
-                <h2 id="personal-heading" className="whitespace-pre-wrap text-3xl font-bold leading-tight text-ink lg:text-[42px]">
+                <h2 id="personal-heading" className="whitespace-pre-wrap text-[26px] font-bold leading-tight text-ink lg:text-[36px]">
                   <span>כתיבת{"\n"}</span>
                   <span>סיפור אישי</span>
                 </h2>
               </div>
-              <p className="w-full text-lg font-semibold leading-normal text-ink-soft lg:text-[22px]">
+              <p className="w-full text-lg font-semibold leading-normal text-ink-soft lg:text-[19px]">
                 אני מגבשת את הזיכרונות שלכם לספר מרגש שמתעד את המורשת המשפחתית מתוך אמונה שלכל אדם יש סיפור ששווה לספר
               </p>
 

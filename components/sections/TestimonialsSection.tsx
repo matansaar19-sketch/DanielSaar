@@ -109,7 +109,7 @@ function MobileTestimonialsCarousel({ items }: { items: Testimonial[] }) {
 
 export function TestimonialsSection({ items }: { items: Testimonial[] }) {
   return (
-    <section aria-labelledby="testimonials-heading" className="relative overflow-hidden bg-white px-4 py-16 sm:px-8 lg:py-[140px]">
+    <section aria-labelledby="testimonials-heading" className="relative overflow-hidden bg-white px-4 py-16 sm:px-8 lg:py-24">
       {/* Decorative oversized quote mark */}
       <span
         aria-hidden="true"
@@ -118,7 +118,7 @@ export function TestimonialsSection({ items }: { items: Testimonial[] }) {
         &rdquo;
       </span>
       <div className="relative mx-auto flex max-w-[1920px] flex-col gap-10 lg:gap-16">
-        <h2 id="testimonials-heading" className="text-center text-3xl font-bold text-ink lg:text-[42px]">
+        <h2 id="testimonials-heading" className="text-center text-[26px] font-bold text-ink lg:text-[36px]">
           חוות דעת
         </h2>
         <MobileTestimonialsCarousel items={items} />

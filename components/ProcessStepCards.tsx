@@ -19,9 +19,9 @@ export function ProcessStepCards({ steps }: { steps: ProcessStep[] }) {
       {steps.map((s) => (
         <div key={s.n} className="flex w-full flex-row items-center self-stretch md:items-stretch steps:w-auto">
           <div className={cardClassName}>
-            <StepNumberLabel n={s.n} className="text-5xl tracking-[0.16px] steps:text-[60px]" />
+            <StepNumberLabel n={s.n} className="text-[32px] tracking-[0.16px] md:text-4xl" />
             <div className="flex w-full flex-col items-start gap-1.5">
-              <h3 className="w-full text-right text-xl font-bold tracking-[0.16px] text-ink steps:text-[24px]">
+              <h3 className="w-full text-right text-xl font-bold tracking-[0.16px] text-ink">
                 {s.title}
               </h3>
               <p className="w-full max-w-none text-right text-xl font-normal tracking-[0.16px] text-ink steps:max-w-[280px] steps:text-[20px] steps:leading-7">

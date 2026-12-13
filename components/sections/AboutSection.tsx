@@ -17,10 +17,10 @@ export function AboutSection() {
               <div className="flex w-full max-w-2xl min-w-0 flex-col items-end gap-10 text-right sm:mx-auto about:order-2 about:mx-0 about:max-w-none about:flex-1 about:gap-[60px]">
                 <div className="flex w-full flex-col items-stretch gap-4 text-right">
                   <p className="text-xl font-semibold tracking-wide text-ink-soft">הסיפור שלי</p>
-                  <h2 id="about-heading" className="w-full text-3xl font-bold text-ink about:text-[42px]">
+                  <h2 id="about-heading" className="w-full text-[26px] font-bold text-ink about:text-[36px]">
                     דניאל סער
                   </h2>
-                  <p className="w-full text-lg leading-10 text-ink-soft about:text-[22px]">
+                  <p className="w-full text-lg leading-10 text-ink-soft about:text-[19px]">
                     היכולת לזקק סיפור למהות שלו – היא המקצוע שלי. עם רקע מקצועי בכתיבת תסריטים, לימודי כתיבה בסם שפיגל וניסיון בבניית אסטרטגיית תוכן לעסקים, בחרתי להפוך זיכרונות, חוויות וסיפורים לתוכן אסתטי ומדויק. בין אם זה בניית מותג או כתיבת מורשת משפחתית, אני כאן כדי לתת לסיפור שלכם קול ומשמעות
                   </p>
                 </div>

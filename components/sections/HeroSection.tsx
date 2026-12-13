@@ -48,10 +48,10 @@ export function HeroSection() {
                     />
                   </div>
                   <div className="flex w-full flex-col items-start gap-2.5 text-right">
-                    <h1 id="hero-heading" className="w-full text-[34px] font-bold text-ink lg:text-[42px]">
+                    <h1 id="hero-heading" className="w-full text-[34px] font-bold text-ink lg:text-[44px]">
                       סטוריטלינג עסקי ואישי
                     </h1>
-                    <p className="w-full text-2xl text-ink-soft">
+                    <p className="w-full text-xl text-ink-soft">
                       כתיבה, עריכה ותכנון תוכן עבור עסקים ואנשים פרטיים
                     </p>
                   </div>
@@ -62,7 +62,7 @@ export function HeroSection() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="ליצירת קשר בוואטסאפ"
-                  className="inline-flex h-12 w-full max-w-[462px] items-center justify-center gap-1 rounded-lg px-5 py-3 text-lg font-semibold"
+                  className="inline-flex h-12 w-full items-center justify-center gap-1 rounded-lg px-7 py-3 sm:w-auto text-lg font-semibold"
                 >
                   <span>ליצירת קשר בוואטסאפ</span>
                   <img src={figma.waHeroButton} alt="" width={24} height={24} className="size-6 shrink-0" aria-hidden />
