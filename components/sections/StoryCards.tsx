@@ -28,7 +28,7 @@ export function PersonalStoryCard() {
       <div className="flex flex-1 flex-col gap-6 bg-white px-4 py-6 text-right sm:px-6 lg:px-6 lg:pb-6 lg:pt-5">
         <div className="flex w-full flex-1 flex-col items-start gap-6">
           <div className="w-full text-right">
-            <h3 className="text-2xl font-bold text-ink lg:text-[28px]">סיפור אישי</h3>
+            <h3 className="text-xl font-bold text-ink lg:text-[22px]">סיפור אישי</h3>
             <p className="mt-2 text-lg font-semibold text-ink-soft lg:text-xl">הפיכת זיכרונות וחוויות חיים לספר כתוב</p>
           </div>
           <ul className="flex w-full flex-col gap-2.5">
@@ -77,7 +77,7 @@ export function BusinessStoryCard() {
       <div className="flex flex-1 flex-col gap-6 bg-white px-4 py-6 text-right sm:px-6 lg:px-6 lg:pb-6 lg:pt-5">
         <div className="flex w-full flex-1 flex-col items-start gap-6">
           <div className="w-full text-right">
-            <h3 className="text-2xl font-bold text-ink lg:text-[28px]">סיפור עסקי</h3>
+            <h3 className="text-xl font-bold text-ink lg:text-[22px]">סיפור עסקי</h3>
             <p className="mt-2 text-lg font-semibold text-ink-soft lg:text-xl">בניית אסטרטגיית תוכן לעסקים</p>
           </div>
           <ul className="flex w-full flex-col gap-2.5">

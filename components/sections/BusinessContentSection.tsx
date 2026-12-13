@@ -52,7 +52,7 @@ export function BusinessContentSection() {
 
                 <span className="rounded-full border border-ink px-4 py-1.5 text-[15px] font-semibold text-ink">לעסקים</span>
 
-                <h2 id="business-heading" className="whitespace-pre-wrap text-3xl font-bold leading-tight text-ink lg:text-[42px]">
+                <h2 id="business-heading" className="whitespace-pre-wrap text-[26px] font-bold leading-tight text-ink lg:text-[36px]">
                   <span>כתיבת תוכן</span>
                   {"\n"}
                   <span>לעסקים</span>
@@ -60,7 +60,7 @@ export function BusinessContentSection() {
 
               </div>
 
-              <p className="w-full text-lg font-semibold text-ink-soft lg:text-[22px]">
+              <p className="w-full text-lg font-semibold text-ink-soft lg:text-[19px]">
                 אני בונה אסטרטגיית תוכן שיווקית שמבדלת אתכם בשוק,{" "}
                 <br className="hidden content:inline" />
                 תוך הבנת הסיפור הייחודי שלכם או של המוצר שלכם
