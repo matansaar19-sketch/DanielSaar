@@ -13,7 +13,7 @@ function IconPair({ mobile, desktop }: { mobile: string; desktop: string }) {
 export function PersonalStoryCard() {
   return (
     <article className="group relative flex h-full w-full max-w-[543px] flex-col overflow-hidden rounded-[20px] border border-ink/20 shadow-[0px_4px_4px_rgba(0,0,0,0.25)] transition-shadow duration-300 hover:shadow-[0px_12px_28px_rgba(15,23,42,0.12)]">
-      <div className="relative h-[170px] w-full shrink-0 overflow-hidden rounded-t-[20px] sm:h-[190px] lg:h-[190px]">
+      <div className="relative h-[170px] w-full shrink-0 overflow-hidden rounded-t-[20px] sm:h-[190px] lg:h-[156px]">
         <picture>
           <source media="(min-width: 1024px)" srcSet={figma.cardPersonalTop.desktop} />
           <img src={figma.cardPersonalTop.mobile} alt="" className="absolute inset-0 h-full w-full object-cover" loading="lazy" decoding="async" />
@@ -65,7 +65,7 @@ export function PersonalStoryCard() {
 export function BusinessStoryCard() {
   return (
     <article className="group relative flex h-full w-full max-w-[551px] flex-col overflow-hidden rounded-[20px] border border-ink/20 shadow-[0px_4px_4px_rgba(0,0,0,0.25)] transition-shadow duration-300 hover:shadow-[0px_12px_28px_rgba(15,23,42,0.12)]">
-      <div className="relative h-[170px] w-full shrink-0 overflow-hidden rounded-t-[20px] sm:h-[190px] lg:h-[190px]">
+      <div className="relative h-[170px] w-full shrink-0 overflow-hidden rounded-t-[20px] sm:h-[190px] lg:h-[156px]">
         <picture>
           <source media="(min-width: 1024px)" srcSet={figma.cardBusinessTop.desktop} />
           <img src={figma.cardBusinessTop.mobile} alt="" className="absolute inset-0 h-full w-full object-cover" loading="lazy" decoding="async" />
