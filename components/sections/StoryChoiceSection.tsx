@@ -14,10 +14,10 @@ export function StoryChoiceSection() {
             <p className="text-xl font-semibold text-ink-soft lg:text-[22px] lg:tracking-wide">סיפור אישי או עסקי</p>
           </div>
           <div className="hidden w-full items-stretch justify-center gap-6 lg:flex">
-            <div className="flex min-w-0 flex-1 basis-0 max-w-[440px] [&>article]:h-full [&>article]:w-full [&>article]:max-w-none">
+            <div className="flex min-w-0 flex-1 basis-0 max-w-[360px] [&>article]:h-full [&>article]:w-full [&>article]:max-w-none">
               <PersonalStoryCard />
             </div>
-            <div className="flex min-w-0 flex-1 basis-0 max-w-[440px] [&>article]:h-full [&>article]:w-full [&>article]:max-w-none">
+            <div className="flex min-w-0 flex-1 basis-0 max-w-[360px] [&>article]:h-full [&>article]:w-full [&>article]:max-w-none">
               <BusinessStoryCard />
             </div>
           </div>
